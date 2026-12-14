@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Reset Now</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gemunu+Libre:wght@600;700;800&family=Noto+Sans+Sinhala:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-book-open"></i> Reset Now
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="about.html" class="active">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="terms-conditions.html">Terms & Conditions</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>About Reset Now</h1>
+            <p>Practical, step-by-step PDF guides focused on 100 ways to earn money, build side income, and grow financially.</p>
+        </div>
+    </section>
+
+    <!-- Main Content Area -->
+    <main class="page-main">
+        <div class="page-card">
+            <div class="section-title page-heading">
+                <h2>Our Mission & Vision</h2>
+                <div class="underline"></div>
+            </div>
+
+            <p class="page-intro">
+                <strong>Reset Now</strong> was created to make actionable money-making knowledge clear, structured, and easy to apply. Instead of scattered information, each PDF guide focuses on a specific method so readers can explore ideas at their own pace.
+            </p>
+
+            <div class="info-grid">
+                <div class="info-box">
+                    <h3><i class="fa-solid fa-file-pdf"></i> Focused PDF Guides</h3>
+                    <p>Every guide is formatted as a clean PDF so you can read it comfortably on your phone, tablet, or computer anytime.</p>
+                </div>
+
+                <div class="info-box">
+                    <h3><i class="fa-solid fa-lightbulb"></i> 100 Practical Angles</h3>
+                    <p>From digital skills and online services to small business ideas, our catalog is organized around diverse ways to generate income.</p>
+                </div>
+
+                <div class="info-box">
+                    <h3><i class="fa-solid fa-layer-group"></i> Simple & Direct</h3>
+                    <p>No clutter or confusion—pick a guide you are interested in, review its details, and get started on your own terms.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Reset Now</h3>
+                <p>ගෙදර ඉදගෙනම සල්ලි හොයන්න පුලුවන් ක්‍රම 100ක් ගැන දැනගන්න අපගේ සුවිශේෂී PDF කට්ටලය අදම මිලදී ගෙන ඔයාගෙ ආර්ථිකය ගොඩනඟා ගන්න.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="terms-conditions.html">Terms & Conditions</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Reset Now. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+        const toggleIcon = menuToggle.querySelector('i');
+
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            if (navMenu.classList.contains('active')) {
+                toggleIcon.classList.remove('fa-bars');
+                toggleIcon.classList.add('fa-xmark');
+            } else {
+                toggleIcon.classList.remove('fa-xmark');
+                toggleIcon.classList.add('fa-bars');
+            }
+        });
+    </script>
+
+<!-- Right-Edge Scroll Slider / Progress Bar -->
+<div class="right-scroll-track" aria-hidden="true">
+    <div class="right-scroll-thumb" id="rightScrollThumb"></div>
+</div>
+
+<!-- Back to Top Button -->
+<button type="button" class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<script src="scroll-track.js" defer></script>
+
+</body>
+</html>
